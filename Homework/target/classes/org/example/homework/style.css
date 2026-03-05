@@ -1,0 +1,183 @@
+/* ═══════════════════════════════════════════════════════════════════════
+   style.css  –  FSC CSC325 Full Stack Project
+   ═══════════════════════════════════════════════════════════════════════ */
+
+.root-pane {
+    -fx-background-color: #b07830;
+}
+
+.menu-bar {
+    -fx-background-color: #8b5e20;
+    -fx-padding: 2 4 2 4;
+}
+
+.menu-bar .menu {
+    -fx-background-color: transparent;
+}
+
+.menu-bar .menu .label {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 13px;
+}
+
+.menu-bar .menu:hover,
+.menu-bar .menu:focused,
+.menu-bar .menu:showing {
+    -fx-background-color: #6b4510;
+}
+
+.context-menu {
+    -fx-background-color: #c8922a;
+    -fx-border-color: #7a4a10;
+    -fx-border-width: 1;
+}
+
+.menu-item {
+    -fx-background-color: transparent;
+}
+
+.menu-item .label {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 13px;
+}
+
+.menu-item:focused,
+.menu-item:hover {
+    -fx-background-color: #8b5e20;
+}
+
+.content-area {
+    -fx-background-color: #b07830;
+    -fx-spacing: 0;
+}
+
+.left-sidebar {
+    -fx-background-color: #b07830;
+    -fx-min-width: 135;
+    -fx-max-width: 135;
+    -fx-pref-width: 135;
+}
+
+.avatar-pane {
+    -fx-background-color: #d0d0d0;
+    -fx-background-radius: 50;
+    -fx-border-color: #888888;
+    -fx-border-radius: 50;
+    -fx-border-width: 1;
+}
+
+.student-table {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #999999;
+    -fx-border-width: 1;
+    -fx-table-cell-border-color: #dddddd;
+}
+
+.student-table .column-header-background {
+    -fx-background-color: #e8e8e8;
+}
+
+.student-table .column-header,
+.student-table .filler {
+    -fx-background-color: #e8e8e8;
+    -fx-border-color: #bbbbbb;
+    -fx-border-width: 0 1 1 0;
+    -fx-size: 28;
+}
+
+.student-table .column-header .label {
+    -fx-text-fill: #1a1a1a;
+    -fx-font-weight: bold;
+    -fx-font-size: 12px;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 0 4 0 4;
+}
+
+.student-table .table-row-cell {
+    -fx-background-color: #ffffff;
+    -fx-border-color: transparent transparent #eeeeee transparent;
+}
+
+.student-table .table-row-cell:odd {
+    -fx-background-color: #f5f5f5;
+}
+
+.student-table .table-row-cell:selected {
+    -fx-background-color: #4d90fe;
+}
+
+.student-table .table-row-cell:selected .text {
+    -fx-fill: #ffffff;
+}
+
+.student-table .placeholder .label {
+    -fx-text-fill: #777777;
+    -fx-font-size: 13px;
+}
+
+.right-panel {
+    -fx-background-color: #44ee00;
+    -fx-min-width: 210;
+    -fx-max-width: 210;
+    -fx-pref-width: 210;
+    -fx-spacing: 6;
+    -fx-padding: 8 8 8 8;
+}
+
+.form-field {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #44ee00;
+    -fx-border-width: 2;
+    -fx-background-radius: 3;
+    -fx-border-radius: 3;
+    -fx-pref-height: 28;
+    -fx-max-width: Infinity;
+    -fx-font-size: 12px;
+    -fx-text-fill: #1a1a1a;
+    -fx-prompt-text-fill: #888888;
+    -fx-padding: 2 6 2 6;
+}
+
+.form-field:focused {
+    -fx-border-color: #22bb00;
+    -fx-background-color: #ffffff;
+    -fx-effect: dropshadow(gaussian, rgba(68,238,0,0.5), 4, 0, 0, 0);
+}
+
+.action-button {
+    -fx-background-color: #b07830;
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6;
+    -fx-border-radius: 6;
+    -fx-pref-height: 40;
+    -fx-cursor: hand;
+    -fx-alignment: CENTER;
+}
+
+.action-button:hover {
+    -fx-background-color: #c98e40;
+}
+
+.action-button:pressed {
+    -fx-background-color: #8b5e20;
+}
+
+.status-bar {
+    -fx-background-color: #c0c0c0;
+    -fx-padding: 2 6 2 6;
+    -fx-pref-height: 22;
+}
+```
+
+---
+
+**File structure — place all 6 files in the same directory:**
+```
+StudentApp.java
+Student.java
+LeftSidebar.java
+StudentTable.java
+RightPanel.java
+style.css
